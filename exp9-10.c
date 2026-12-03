@@ -6,6 +6,6 @@ int main() {
     char c = 'A';
     double d =7986524.854646;
     long long int e = 846854641568584;
-    printf("%d\n%.3f\n%c\n%f\n%lld", camelMEthod,_b,c,d,e);
+    printf("% s\n%d\n%.3f\n%c\n%f\n%lld",Einstien, camelMEthod,_b,c,d,e);
     return 0; 
 }
